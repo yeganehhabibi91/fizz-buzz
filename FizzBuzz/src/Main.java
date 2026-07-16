@@ -9,15 +9,12 @@ public class Main {
         while(true){
         System.out.print("Bitte geben Sie eine Zahl ein:");
         int zahl = input.nextInt();
-        if (zahl % 5 == 0)
-        {
-            if (zahl % 3 == 0)
-                System.out.println("FizzBuzz");
-            else
-                System.out.println("Fizz");
-        }
+        if (zahl % 5 == 0 && zahl % 3 == 0)
+            System.out.println("FizzBuzz");
         else if (zahl % 3 == 0)
             System.out.println("Buzz");
+        else if (zahl % 5 == 0)
+            System.out.println("Fizz");
         else
             System.out.println(zahl);
 
